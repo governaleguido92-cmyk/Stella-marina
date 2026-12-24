@@ -71,6 +71,17 @@ from = "/contatti"
 to = "/contatti.html"
 status = 200
 
+# Vecchia pagina Prezzi (rimossa): Google la mostra ancora per le ricerche "prezzi", la mandiamo ai gommoni
+[[redirects]]
+from = "/prezzi-noleggio-favignana.html"
+to = "/noleggio-gommoni-favignana.html"
+status = 301
+
+[[redirects]]
+from = "/prezzi-noleggio-favignana"
+to = "/noleggio-gommoni-favignana.html"
+status = 301
+
 # 404 handling - serve custom 404 page
 [[redirects]]
 from = "/*"
