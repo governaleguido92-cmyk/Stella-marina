@@ -10,26 +10,22 @@ var CONV_TELEFONO   = 'AW-18209845790/MYxQCK2Lg9ocEJ7kkOtD'; // "Chiamata Telefo
 // Registra il tag Google Ads (si appoggia al gtag.js già caricato)
 gtag('config', ADS_ID);
 
-// ── WhatsApp ─────────────────────────────────────────────────
-document.querySelectorAll('a[href*="wa.me"]').forEach(function(el) {
-  el.addEventListener('click', function() {
-    gtag('event', 'click_whatsapp'); // evento chiave GA4
-    gtag('event', 'conversion', {
-      send_to: CONV_WHATSAPP,
-      value: 1.0,
-      currency: 'EUR'
-    });
-  });
-});
+// ── Clic su WhatsApp e telefono ──────────────────────────────
+// Un solo ascoltatore sul documento: conta anche i link il cui href viene
+// inserito dopo il caricamento (quiz) e le schede che usano onclick.
+var CLICK_TRACKING = [
+  { selector: 'a[href*="wa.me"], [onclick*="wa.me"]', event: 'click_whatsapp', conversion: CONV_WHATSAPP },
+  { selector: 'a[href^="tel:"]',                      event: 'click_telefono', conversion: CONV_TELEFONO }
+];
 
-// ── Chiamata telefonica ───────────────────────────────────────
-document.querySelectorAll('a[href*="tel:"]').forEach(function(el) {
-  el.addEventListener('click', function() {
-    gtag('event', 'click_telefono'); // evento chiave GA4
+document.addEventListener('click', function(e) {
+  CLICK_TRACKING.forEach(function(rule) {
+    if (!e.target.closest(rule.selector)) return;
+    gtag('event', rule.event); // evento GA4
     gtag('event', 'conversion', {
-      send_to: CONV_TELEFONO,
+      send_to: rule.conversion,
       value: 1.0,
       currency: 'EUR'
     });
   });
-});
+}, true);
