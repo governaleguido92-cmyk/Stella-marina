@@ -269,6 +269,7 @@
       "description": "Noleggio barche a Favignana con patente nautica. Giornata intera 8h. Isole Egadi: Favignana e Levanzo.",
       "provider": {
         "@type": "LocalBusiness",
+        "@id": "https://www.barchefavignana.it/#business",
         "name": "Stella Marina Favignana",
         "url": "https://www.barchefavignana.it",
         "telephone": "+393290865808",
@@ -284,11 +285,6 @@
           "@type": "GeoCoordinates",
           "latitude": 37.9216,
           "longitude": 12.3275
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "31"
         },
         "sameAs": [
           "https://maps.google.com/?cid=6001861766262800434",
@@ -353,9 +349,28 @@
   ]
 }
 </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.barchefavignana.it/"},{"@type":"ListItem","position":2,"name":"Noleggio Barche Favignana","item":"https://www.barchefavignana.it/noleggio-barche-favignana.html"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.barchefavignana.it/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Noleggio Barche Favignana",
+      "item": "https://www.barchefavignana.it/noleggio-barche-favignana.html"
+    }
+  ]
+}
+</script>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEY5393Y7F"></script>
+  <script src="/consent.js"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -566,7 +581,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11"/><path d="M12 3L5 14h14L12 3z"/><path d="M3 19c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0"/></svg>
             </div>
             <h3>Barche Comode</h3>
-            <p>Imbarcazioni spaziosse e dotate di tutto il necessario per famiglie e gruppi: tettoia, borsa frigo, doccetta.</p>
+            <p>Imbarcazioni spaziose e dotate di tutto il necessario per famiglie e gruppi: tettoia, borsa frigo, doccetta.</p>
           </div>
           <div class="why-item reveal reveal-delay-2" data-num="03">
             <div class="why-icon" aria-hidden="true">
@@ -823,7 +838,8 @@
         <a href="tel:+393290865808">329 086 5808</a>
         <a href="/contatti.html">Pagina Contatti</a>
         <a href="https://share.google/E3K0fNaK13dyvTNSR" target="_blank" rel="noopener">Google Maps</a>
-        <a href="#privacy">Privacy Policy</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="#" data-cookie-prefs>Preferenze cookie</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -968,16 +984,7 @@
     });
   </script>
 
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on("init", function(user) {
-        if (!user) {
-          window.netlifyIdentity.on("login", function() { document.location.href = "/admin/"; });
-        }
-      });
-    }
-  </script>
+  <script src="/identity-loader.js"></script>
 <script src="/google-ads-conversions.js"></script>
 </body>
 </html>

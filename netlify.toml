@@ -110,6 +110,12 @@ Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
 # SEO indexing - allow all pages to be indexed by default
 X-Robots-Tag = "index, follow"
 
+# Area admin fuori dai motori di ricerca
+[[headers]]
+for = "/admin/*"
+[headers.values]
+X-Robots-Tag = "noindex"
+
 # HTML pages - no caching + SEO indexing enabled
 [[headers]]
 for = "/*.html"
@@ -127,9 +133,9 @@ Content-Type = "application/javascript"
 
 # Images - 1 year cache
 [[headers]]
-for = "/images/*.{png,jpg,jpeg,gif,webp,svg}"
+for = "/images/*"
 [headers.values]
-Cache-Control = "public, max-age=31536000, immutable"
+Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"
 
 # Fonts - 1 year cache
 [[headers]]

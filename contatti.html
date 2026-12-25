@@ -237,16 +237,11 @@
   "@graph": [
     {
       "@type": "LocalBusiness",
+      "@id": "https://www.barchefavignana.it/#business",
       "name": "Stella Marina Favignana",
       "url": "https://www.barchefavignana.it",
       "telephone": "+393290865808",
-      "email": "governaleguido92@gmail.com",
       "description": "Noleggio barche e gommoni a Favignana. Transfer Trapani–Favignana. Escursioni guidate alle Isole Egadi. Aperitivo al tramonto.",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "31"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Circolo Nautico Favignana",
@@ -273,7 +268,9 @@
             "Sunday"
           ],
           "opens": "09:00",
-          "closes": "18:00"
+          "closes": "18:00",
+          "validFrom": "2027-05-01",
+          "validThrough": "2027-09-30"
         }
       ],
       "contactPoint": {
@@ -315,7 +312,7 @@
 }
 </script>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEY5393Y7F"></script>
+  <script src="/consent.js"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -630,7 +627,8 @@
         <a href="tel:+393290865808">329 086 5808</a>
         <a href="/contatti.html">Pagina Contatti</a>
         <a href="https://share.google/E3K0fNaK13dyvTNSR" target="_blank" rel="noopener">Google Maps</a>
-        <a href="#privacy">Privacy Policy</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="#" data-cookie-prefs>Preferenze cookie</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -696,16 +694,7 @@
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   </script>
 
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on("init", function(user) {
-        if (!user) {
-          window.netlifyIdentity.on("login", function() { document.location.href = "/admin/"; });
-        }
-      });
-    }
-  </script>
+  <script src="/identity-loader.js"></script>
 <script src="/google-ads-conversions.js"></script>
 </body>
 </html>

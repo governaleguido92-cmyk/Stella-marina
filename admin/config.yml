@@ -20,6 +20,14 @@ collections:
         fields:
           - { label: "Contenuto", name: "body", widget: "text" }
 
+      - name: "privacy"
+        label: "Privacy e Cookie"
+        file: "privacy.html"
+        format: raw
+        extension: html
+        fields:
+          - { label: "Contenuto", name: "body", widget: "text" }
+
       - name: "gommoni"
         label: "Noleggio Gommoni"
         file: "noleggio-gommoni-favignana.html"

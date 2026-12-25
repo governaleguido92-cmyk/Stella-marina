@@ -289,14 +289,10 @@
   "@graph": [
     {
       "@type": "LocalBusiness",
+      "@id": "https://www.barchefavignana.it/#business",
       "name": "Stella Marina Favignana",
       "url": "https://www.barchefavignana.it",
       "telephone": "+393290865808",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "31"
-      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Circolo Nautico Favignana",
@@ -317,7 +313,29 @@
         "https://www.tripadvisor.it/Attraction_Review-g657290-d25559276-Reviews-Stella_Marina_Noleggio_Gommoni-Isola_di_Favignana_Aegadian_Islands_Islands_of_Si.html",
         "https://www.paginegialle.it/stella-marina-noleggio-gommoni-favignana"
       ],
-      "hasMap": "https://maps.google.com/?cid=6001861766262800434"
+      "hasMap": "https://maps.google.com/?cid=6001861766262800434",
+      "description": "Noleggio gommoni senza patente e barche a Favignana, escursioni alle Egadi, aperitivo al tramonto e transfer da Trapani.",
+      "image": "https://www.barchefavignana.it/images/Hero.webp",
+      "logo": "https://www.barchefavignana.it/logo_modern.svg",
+      "priceRange": "Da 35 €",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00",
+          "validFrom": "2027-05-01",
+          "validThrough": "2027-09-30"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -359,9 +377,9 @@
   ]
 }
 </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.barchefavignana.it/"}]}</script>
+  
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEY5393Y7F"></script>
+  <script src="/consent.js"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -766,7 +784,7 @@
       <div class="container">
         <span class="section-eyebrow">I Nostri Vantaggi</span>
         <h2 class="section-title">Perché Scegliere <em>Stella Marina</em></h2>
-        <p class="section-sub">Tutto incluso, nessuna sorpresa. Ecco cosa ci distingue dagli altri noleggi a Favignana.</p>
+        <p class="section-sub">Prezzi chiari, nessuna sorpresa. Ecco cosa ci distingue dagli altri noleggi a Favignana.</p>
         <div class="why-grid">
           <div class="why-item reveal" data-num="01">
             <div class="why-icon" aria-hidden="true">
@@ -779,8 +797,8 @@
             <div class="why-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
-            <h3>Tutto Incluso</h3>
-            <p>Assicurazione, giubbotti di salvataggio, borsa frigo e briefing pre-partenza. Zero sorprese.</p>
+            <h3>Prezzi Chiari</h3>
+            <p>Assicurazione, giubbotti di salvataggio, borsa frigo e briefing pre-partenza inclusi. Carburante a parte.</p>
           </div>
           <div class="why-item reveal reveal-delay-2" data-num="03">
             <div class="why-icon" aria-hidden="true">
@@ -1109,7 +1127,8 @@
         <a href="tel:+393290865808">329 086 5808</a>
         <a href="/contatti.html">Pagina Contatti</a>
         <a href="https://share.google/E3K0fNaK13dyvTNSR" target="_blank" rel="noopener">Google Maps</a>
-        <a href="#privacy">Privacy Policy</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="#" data-cookie-prefs>Preferenze cookie</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1254,16 +1273,7 @@
     });
   </script>
 
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on("init", function(user) {
-        if (!user) {
-          window.netlifyIdentity.on("login", function() { document.location.href = "/admin/"; });
-        }
-      });
-    }
-  </script>
+  <script src="/identity-loader.js"></script>
 <script src="/google-ads-conversions.js"></script>
 
   <!-- Mappa Esplora Favignana (Leaflet + OpenStreetMap) -->

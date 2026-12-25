@@ -3,9 +3,6 @@
 
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /editor-semplice.html
-Disallow: /stella-marina-seo-tracker.html
 
 # Crawl delay
 Crawl-delay: 1

@@ -305,6 +305,7 @@
       "description": "Noleggio gommoni fino a 40 cv senza patente nautica a Favignana. Giornata intera 8 ore. Borsa frigo e briefing inclusi.",
       "provider": {
         "@type": "LocalBusiness",
+        "@id": "https://www.barchefavignana.it/#business",
         "name": "Stella Marina Favignana",
         "url": "https://www.barchefavignana.it",
         "telephone": "+393290865808",
@@ -320,11 +321,6 @@
           "@type": "GeoCoordinates",
           "latitude": 37.9216,
           "longitude": 12.3275
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "31"
         },
         "sameAs": [
           "https://maps.google.com/?cid=6001861766262800434",
@@ -411,7 +407,7 @@
 }
 </script>
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEY5393Y7F"></script>
+  <script src="/consent.js"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -875,7 +871,8 @@
         <a href="tel:+393290865808">329 086 5808</a>
         <a href="/contatti.html">Pagina Contatti</a>
         <a href="https://share.google/E3K0fNaK13dyvTNSR" target="_blank" rel="noopener">Google Maps</a>
-        <a href="#privacy">Privacy Policy</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="#" data-cookie-prefs>Preferenze cookie</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -1021,16 +1018,7 @@
     });
   </script>
 
-  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
-  <script>
-    if (window.netlifyIdentity) {
-      window.netlifyIdentity.on("init", function(user) {
-        if (!user) {
-          window.netlifyIdentity.on("login", function() { document.location.href = "/admin/"; });
-        }
-      });
-    }
-  </script>
+  <script src="/identity-loader.js"></script>
 <script src="/google-ads-conversions.js"></script>
 </body>
 </html>
