@@ -351,6 +351,13 @@
     .hero-price { display:inline-flex; flex-direction:column; align-items:center; gap:.15rem; margin:0 auto 1.6rem; padding:.7rem 1.2rem; border-radius:14px; background:rgba(212,165,116,.14); border:1px solid rgba(212,165,116,.45); color:#fff; }
     .hero-price strong { font-size:1.35rem; font-weight:700; color:#d4a574; }
     .hero-price span { font-size:.85rem; color:rgba(255,255,255,.85); }
+  
+    /* In breve: riassunto citabile sotto l'hero */
+    .in-breve{background:#1a1612;padding:clamp(2.5rem,6vw,4rem) 1.5rem}
+    .in-breve>div{max-width:68ch;margin:0 auto}
+    .in-breve h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.35rem,3.4vw,1.8rem);line-height:1.25;color:#f3e9dc;margin:0 0 .9rem;text-wrap:balance}
+    .in-breve p{font-size:1.05rem;line-height:1.7;color:#d9cbb8;margin:0}
+    .in-breve a{color:#d4a574;font-weight:700;white-space:nowrap}
   </style>
 </head>
 <body>
@@ -419,6 +426,14 @@
       </div>
       <div class="dk-scroll-hint" aria-hidden="true">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10l5 5 5-5"/></svg>
+      </div>
+    </section>
+
+    <!-- ═══════ IN BREVE ═══════ -->
+    <section class="in-breve" aria-labelledby="in-breve-titolo">
+      <div>
+        <h2 id="in-breve-titolo">Com’è l’aperitivo in barca al tramonto a Favignana?</h2>
+        <p>È un’uscita serale di Stella Marina da maggio a settembre, per massimo 10 persone: imbarco alle 19:30 e rientro tra le 21:30 e le 22:00, con cocktail, vini siciliani e stuzzichini a bordo. Prezzo a partire da 35&nbsp;€ a persona. Si prenota su WhatsApp o al <a href="tel:+393290865808">329 086 5808</a>.</p>
       </div>
     </section>
 
